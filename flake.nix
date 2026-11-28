@@ -62,12 +62,12 @@
           enable = true;
           nssmdns4 = true;
           openFirewall = true;
-          publish = {
-            enable = true;
-            addresses = true;
-            workstation = true;
-            userServices = true;
-            domain = true;
+          settings = {
+            publish = {
+              publish-addresses = true;
+              publish-workstation = true;
+              publish-domain = true;
+            };
           };
         };
 
